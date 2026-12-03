@@ -18,9 +18,10 @@ These are to be validated with the Project Community.
   * Selective disclosure
   * Support for specific crypto-suites
 * Fix UX to filter features by subsets of audiences (issuers, verifiers, holders)
+* Explore using [EARL](https://www.w3.org/WAI/standards-guidelines/act/report/earl/) as the common reporting format
 
 ## Promotional Goals
 
-* Blog post announcing Can I VC as the first pilot of the Open Source Program
-* Breakout session at TPAC 2026 on the experience of setting up the pilot
-* Mention this pilot at the Internet Identity Workshop
+* [] Mention this pilot at the Internet Identity Workshop
+* [x] Blog post announcing Can I VC as the first pilot of the Open Source Program
+* [x] Breakout session at TPAC 2026 on the experience of setting up the pilot
